@@ -1,0 +1,14 @@
+C:\Users\Docente\Desktop\alias\MonitoreoIndustrial\bin\Debug\net10.0\MonitoreoIndustrial.exe
+C:\Users\Docente\Desktop\alias\MonitoreoIndustrial\bin\Debug\net10.0\MonitoreoIndustrial.deps.json
+C:\Users\Docente\Desktop\alias\MonitoreoIndustrial\bin\Debug\net10.0\MonitoreoIndustrial.runtimeconfig.json
+C:\Users\Docente\Desktop\alias\MonitoreoIndustrial\bin\Debug\net10.0\MonitoreoIndustrial.dll
+C:\Users\Docente\Desktop\alias\MonitoreoIndustrial\bin\Debug\net10.0\MonitoreoIndustrial.pdb
+C:\Users\Docente\Desktop\alias\MonitoreoIndustrial\obj\Debug\net10.0\MonitoreoIndustrial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Docente\Desktop\alias\MonitoreoIndustrial\obj\Debug\net10.0\MonitoreoIndustrial.AssemblyInfoInputs.cache
+C:\Users\Docente\Desktop\alias\MonitoreoIndustrial\obj\Debug\net10.0\MonitoreoIndustrial.AssemblyInfo.cs
+C:\Users\Docente\Desktop\alias\MonitoreoIndustrial\obj\Debug\net10.0\MonitoreoIndustrial.csproj.CoreCompileInputs.cache
+C:\Users\Docente\Desktop\alias\MonitoreoIndustrial\obj\Debug\net10.0\MonitoreoIndustrial.dll
+C:\Users\Docente\Desktop\alias\MonitoreoIndustrial\obj\Debug\net10.0\refint\MonitoreoIndustrial.dll
+C:\Users\Docente\Desktop\alias\MonitoreoIndustrial\obj\Debug\net10.0\MonitoreoIndustrial.pdb
+C:\Users\Docente\Desktop\alias\MonitoreoIndustrial\obj\Debug\net10.0\MonitoreoIndustrial.genruntimeconfig.cache
+C:\Users\Docente\Desktop\alias\MonitoreoIndustrial\obj\Debug\net10.0\ref\MonitoreoIndustrial.dll
