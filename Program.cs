@@ -1,4 +1,5 @@
-﻿using System;
+//Revisado por el Ing. Jefe de Planta.
+using System;
 
 class MonitoreoIndustrial
 {
