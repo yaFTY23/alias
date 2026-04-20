@@ -20,6 +20,11 @@ class MonitoreoIndustrial
         }
         return false;
     }
+    static void CalibrarSensor(ref double temperatura, double ajuste)
+    {
+        temperatura += ajuste;
+    }
+
 
     static void Main()
     {
@@ -36,5 +41,9 @@ class MonitoreoIndustrial
         {
             Console.WriteLine("Estado del motor: Operativo y estable.");
         }
+        Console.WriteLine("\n--- Modo Calibración ---");
+        double ajusteTecnico = 2.5;
+        CalibrarSensor(ref lecturaSensor, ajusteTecnico);
+        Console.WriteLine($"Temperatura tras calibración de +{ajusteTecnico}°C: {lecturaSensor}°C");
     }
 }
